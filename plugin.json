@@ -1,0 +1,29 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "chatgpt-plugin-inspector",
+  "version": "0.1.0",
+  "description": "Private MCP/ASDK Plugin inspection toolkit with source-backed diagnostics.",
+  "author": {
+    "name": "sasa-sasa-ki"
+  },
+  "homepage": "https://workspace.sasanoha.dev/",
+  "extensions": {
+    "com.openai": {
+      "apps": "./.app.json",
+      "interface": {
+        "displayName": "Plugin Inspector",
+        "shortDescription": "MCP・Private Plugin診断",
+        "longDescription": "MCP backend、tool inventory、ASDK gateway、ChatGPTへの露出およびUI描画を切り分けて検証する個人用Pluginです。観測できない層は未確認と明示します。",
+        "developerName": "sasa-sasa-ki",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Interactive"
+        ],
+        "websiteURL": "https://workspace.sasanoha.dev/",
+        "defaultPrompt": [
+          "Plugin Inspectorを使いMCPの接続・ツール定義・ChatGPT露出を個別に検証し、実測値と未確認事項を分けて説明してください。"
+        ]
+      }
+    }
+  }
+}

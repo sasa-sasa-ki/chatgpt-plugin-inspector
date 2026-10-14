@@ -1,0 +1,19 @@
+{
+  "schema": "workspace-ci/v1",
+  "name": "Plugin Inspector verification",
+  "commandTimeoutMinutes": 10,
+  "cleanWorkspace": true,
+  "reportStatus": true,
+  "steps": [
+    {
+      "name": "install",
+      "run": "npm ci --no-audit --no-fund",
+      "timeoutMinutes": 5
+    },
+    {
+      "name": "verify",
+      "run": "npm run verify",
+      "timeoutMinutes": 5
+    }
+  ]
+}

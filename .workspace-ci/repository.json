@@ -1,0 +1,20 @@
+{
+  "schema": "workspace-ci/repository-v1",
+  "enabled": true,
+  "branches": [
+    "main"
+  ],
+  "scan": {
+    "webhook": false,
+    "fullSweep": false
+  },
+  "targets": [
+    {
+      "id": "repository",
+      "root": ".",
+      "workflow": ".workspace-ci/workflow.json",
+      "local": true,
+      "actionsFallback": false
+    }
+  ]
+}
