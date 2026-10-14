@@ -13,7 +13,9 @@
     "test": "tsx --test tests/*.test.ts",
     "verify": "npm run typecheck && npm test && npm run build",
     "serve": "node dist/src/main.js",
-    "serve:stdio": "node dist/src/main.js --stdio"
+    "serve:stdio": "node dist/src/main.js --stdio",
+    "deploy": "wrangler deploy",
+    "deploy:dry-run": "wrangler deploy --dry-run"
   },
   "dependencies": {
     "@modelcontextprotocol/express": "2.0.0",
@@ -25,7 +27,8 @@
     "@types/express": "^5.0.0",
     "@types/node": "^24.0.0",
     "tsx": "^4.20.6",
-    "typescript": "^5.9.3"
+    "typescript": "^5.9.3",
+    "wrangler": "^4.146.0"
   },
   "repository": {
     "type": "git",
