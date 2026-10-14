@@ -15,7 +15,8 @@
     "serve": "node dist/src/main.js",
     "serve:stdio": "node dist/src/main.js --stdio",
     "deploy": "wrangler deploy",
-    "deploy:dry-run": "wrangler deploy --dry-run"
+    "deploy:dry-run": "wrangler deploy --dry-run",
+    "check:direct-exposure": "npm run build --silent && node scripts/check-direct-exposure.mjs"
   },
   "dependencies": {
     "@modelcontextprotocol/express": "2.0.0",

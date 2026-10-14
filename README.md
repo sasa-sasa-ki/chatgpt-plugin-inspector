@@ -25,7 +25,12 @@ MCP endpoint: `http://127.0.0.1:3017/mcp`; local health: `http://127.0.0.1:3017/
 - 既存Development Toolkit、Workspace Core、Progress Pluginと責務を重複させない
 - Plugin packageは `plugin.json`, `.codex-plugin/plugin.json`, `.app.json`, `skills/` のみ
 - 独立backend予定: `https://workspace.sasanoha.dev/apps/plugin-inspector/mcp`
-- shared ASDK Appは実在する登録IDに依存。Gatewayへ機能を統合して初めてChatGPTに露出
+- **Plugin Inspectorの現在のApp IDはDevelopment Toolkit、Progressと共有されており、直接ツール露出は未成立**。Backendと共有Gatewayの成功だけでは直接露出を保証できない
+- Inspector専用のregistered ASDK App IDが必要。App作成後に `.app.json` を専用IDへrebindし、既存Private Pluginを更新する
 - USER / PRIVATE、monorepo不採用、CI=workspace-ci
 
-設計詳細と未完了の公開工程: [docs/architecture.md](docs/architecture.md)
+直接露出の不具合、App ID衝突の検証および専用ID取得後の手順: [docs/direct-exposure-repair.md](docs/direct-exposure-repair.md)。
+
+`npm run check:direct-exposure` は現時点で意図的に終了コード2（共有App ID）を返します。この検査の成功もChatGPT内での直接呼び出しを意味しません。
+
+設計詳細: [docs/architecture.md](docs/architecture.md)

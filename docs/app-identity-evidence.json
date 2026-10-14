@@ -1,0 +1,14 @@
+{
+  "capturedAt": "2026-10-14",
+  "source": "ChatGPT Plugin Creator get_plugin_files: existing USER/PRIVATE releases",
+  "otherBindings": [
+    {
+      "pluginName": "chatgpt-development-toolkit-plugin",
+      "appId": "asdk_app_sites_32b9c889c580819198e71fd41f396d80"
+    },
+    {
+      "pluginName": "chatgpt-progress-plugin",
+      "appId": "asdk_app_sites_32b9c889c580819198e71fd41f396d80"
+    }
+  ]
+}
